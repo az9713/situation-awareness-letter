@@ -1,0 +1,194 @@
+{
+  "p": {
+    "label": "Initially automatable research share",
+    "min": 0,
+    "max": 99,
+    "step": 1,
+    "value": 85,
+    "unit": "%"
+  },
+  "speed": {
+    "label": "Speedup on automated tasks",
+    "min": 1,
+    "max": 40,
+    "step": 1,
+    "value": 20,
+    "unit": "×"
+  },
+  "elasticity": {
+    "label": "Research-to-algorithm conversion elasticity",
+    "min": 0.1,
+    "max": 1,
+    "step": 0.05,
+    "value": 0.85,
+    "unit": ""
+  },
+  "feedback": {
+    "label": "Automation feedback per progress-year",
+    "min": 0,
+    "max": 0.8,
+    "step": 0.05,
+    "value": 0.3,
+    "unit": ""
+  },
+  "compute": {
+    "label": "Physical compute growth per year",
+    "min": 1,
+    "max": 5,
+    "step": 0.1,
+    "value": 3,
+    "unit": "×"
+  },
+  "cap": {
+    "label": "Maximum feasible annual progress rate",
+    "min": 0.5,
+    "max": 10,
+    "step": 0.5,
+    "value": 6,
+    "unit": "× baseline"
+  },
+  "pacing": {
+    "label": "Progress withheld or delayed by pacing",
+    "min": 0,
+    "max": 80,
+    "step": 5,
+    "value": 10,
+    "unit": "%"
+  },
+  "threshold": {
+    "label": "User-defined capability milestone",
+    "min": 2,
+    "max": 15,
+    "step": 0.5,
+    "value": 6,
+    "unit": "progress-years"
+  },
+  "lag": {
+    "label": "Lag from milestone to usable deployment",
+    "min": 0,
+    "max": 36,
+    "step": 3,
+    "value": 6,
+    "unit": "months"
+  },
+  "demand": {
+    "label": "Growth in paid useful work per year",
+    "min": -20,
+    "max": 100,
+    "step": 5,
+    "value": 65,
+    "unit": "%"
+  },
+  "supply": {
+    "label": "Quality-adjusted infrastructure supply growth",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "value": 35,
+    "unit": "%"
+  },
+  "priceElasticity": {
+    "label": "Scarcity-price sensitivity",
+    "min": 0,
+    "max": 1.5,
+    "step": 0.1,
+    "value": 0.8,
+    "unit": ""
+  },
+  "labMargin": {
+    "label": "Lab cash margin before reinvestment",
+    "min": 10,
+    "max": 70,
+    "step": 5,
+    "value": 45,
+    "unit": "%"
+  },
+  "erosion": {
+    "label": "Annual lab realized-price erosion",
+    "min": 0,
+    "max": 40,
+    "step": 5,
+    "value": 5,
+    "unit": "%"
+  },
+  "reinvest": {
+    "label": "Reinvestment charge",
+    "min": 0,
+    "max": 40,
+    "step": 5,
+    "value": 15,
+    "unit": "% of base"
+  },
+  "cliff": {
+    "label": "Last productive year before obsolescence",
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "value": 6,
+    "unit": "year"
+  },
+  "discount": {
+    "label": "Enterprise discount rate",
+    "min": 5,
+    "max": 30,
+    "step": 1,
+    "value": 15,
+    "unit": "%"
+  },
+  "debt": {
+    "label": "Opening net debt / entry enterprise value",
+    "min": 0,
+    "max": 70,
+    "step": 5,
+    "value": 20,
+    "unit": "%"
+  },
+  "interest": {
+    "label": "Debt interest rate for coverage check",
+    "min": 3,
+    "max": 20,
+    "step": 1,
+    "value": 10,
+    "unit": "%"
+  },
+  "dilution": {
+    "label": "Annual equity dilution haircut",
+    "min": 0,
+    "max": 10,
+    "step": 1,
+    "value": 3,
+    "unit": "%"
+  },
+  "terminal": {
+    "label": "Terminal multiple of year-seven cash flow",
+    "min": 0,
+    "max": 20,
+    "step": 1,
+    "value": 8,
+    "unit": "×"
+  },
+  "entryLab": {
+    "label": "Lab entry EV / current annual revenue",
+    "min": 1,
+    "max": 25,
+    "step": 0.5,
+    "value": 10,
+    "unit": "×"
+  },
+  "entryCompute": {
+    "label": "Compute entry EV / current annual revenue",
+    "min": 0.5,
+    "max": 10,
+    "step": 0.5,
+    "value": 3,
+    "unit": "×"
+  },
+  "entryMemory": {
+    "label": "Memory entry EV / current annual revenue",
+    "min": 0.5,
+    "max": 10,
+    "step": 0.5,
+    "value": 2.5,
+    "unit": "×"
+  }
+}

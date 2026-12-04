@@ -1,0 +1,267 @@
+{
+  "research_as_of": "2026-12-03",
+  "publication_scope": "Independent public commentary and educational sensitivity models",
+  "sources": [
+    {
+      "id": "S00",
+      "title": "Situational Awareness LP — Letter 5",
+      "date": "2026-11-24",
+      "kind": "Investor letter under review",
+      "url": "",
+      "coverage": "167-page investor letter dated November 24, 2026; full text read and selected key charts inspected. The source PDF is not redistributed. Issuer authenticity and reported fund performance have not been independently audited.",
+      "input": "Situational Awareness LP, Letter 5 (Q3 2026), November 24, 2026",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S01",
+      "title": "Independent assessment of AI R&D acceleration at Anthropic",
+      "date": "2026-11-05",
+      "kind": "METR / external assessment",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "coverage": "Public report inspected, including executive conclusions, methods, redactions and limitations. Private underlying evidence is not publicly reproducible.",
+      "input": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S02",
+      "title": "AI R&D-relevant capabilities are improving rapidly and getting harder to measure",
+      "date": "2026-11-20",
+      "kind": "METR / external evaluation",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "coverage": "Public results and methodological discussion inspected. Public models and task suites; not the complete internal lab frontier.",
+      "input": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S03",
+      "title": "Research acceleration: The jagged frontier",
+      "date": "2026-11-18",
+      "kind": "OpenAI / company research",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "coverage": "Company measurements inspected. Useful primary disclosure, not an independent causal experiment.",
+      "input": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S04",
+      "title": "When AI builds itself",
+      "date": "2026-06; accessed 2026-12-03",
+      "kind": "Anthropic / company research",
+      "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+      "coverage": "Public discussion of execution, research judgment and internal engineering metrics inspected.",
+      "input": "https://www.anthropic.com/institute/recursive-self-improvement",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S05",
+      "title": "The Economics of Recursive Self-Improvement",
+      "date": "2026-09-14",
+      "kind": "Cunningham et al. / research preprint",
+      "url": "https://arxiv.org/abs/2609.15802",
+      "coverage": "Abstract and available HTML introduction inspected. The tentative September calibration is not a current definitive estimate.",
+      "input": "https://arxiv.org/abs/2609.15802",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S06",
+      "title": "Recursive self-improvement of AI research agents",
+      "date": "2026-09-22",
+      "kind": "Srikanth et al., Weco AI / research preprint",
+      "url": "https://arxiv.org/html/2609.26457v1",
+      "coverage": "Methods and ignition-test discussion inspected. Harness improvement with fixed underlying models; limited seeds.",
+      "input": "https://arxiv.org/html/2609.26457v1",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S07",
+      "title": "Can AI automate AI R&D yet? Early evidence from InnovationEval",
+      "date": "2026-10-07",
+      "kind": "Epoch AI / external evaluation",
+      "url": "https://epoch.ai/publications/innovationeval",
+      "coverage": "Task design, results and limitations inspected. Small number of costly runs; newer models face memorization issues.",
+      "input": "https://epoch.ai/publications/innovationeval",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S08",
+      "title": "Epoch Capabilities Index: methodology",
+      "date": "Accessed 2026-12-03",
+      "kind": "Epoch AI / measurement documentation",
+      "url": "https://epoch.ai/data/eci-documentation/methodology",
+      "coverage": "IRT and Bayesian methodology inspected. Capability index is not a direct economic-output measure.",
+      "input": "https://epoch.ai/data/eci-documentation/methodology",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S09",
+      "title": "The demand for frontier intelligence",
+      "date": "2026-12-02",
+      "kind": "OpenAI Economic Research / company research",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "coverage": "Public business-usage analysis inspected. Requests and associations are not revenue or causal productivity estimates.",
+      "input": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S10",
+      "title": "Anthropic S-1/A, Amendment No. 2",
+      "date": "2026-11-10",
+      "kind": "SEC EDGAR / issuer filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "coverage": "Selected financial statements, quarterly tables, cash flow, commitments and governance disclosures inspected. Quarterly data are unaudited.",
+      "input": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S11",
+      "title": "SK hynix announces Q3 2026 financial results",
+      "date": "2026-10-28",
+      "kind": "SK hynix / issuer release",
+      "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "coverage": "Results and capacity commentary inspected. The shortage-through-2030 statement is management guidance.",
+      "input": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S12",
+      "title": "Co-designing AI model attention for fast, interactive long-context inference",
+      "date": "2026-07-31",
+      "kind": "NVIDIA / engineering publication",
+      "url": "https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference",
+      "coverage": "Primary engineering account inspected. Distinguishes compute-heavy prefill and memory-heavy decode.",
+      "input": "https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S13",
+      "title": "DeepSeek-V2 technical report",
+      "date": "2024-06-19 revision",
+      "kind": "DeepSeek-AI / technical report",
+      "url": "https://arxiv.org/abs/2405.04434",
+      "coverage": "Abstract inspected. Reported KV-cache reduction is relative to DeepSeek 67B, not an industry demand forecast.",
+      "input": "https://arxiv.org/abs/2405.04434",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S14",
+      "title": "World Robotics 2026 — Industrial Robots, executive summary",
+      "date": "2026-09",
+      "kind": "International Federation of Robotics / industry statistics",
+      "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+      "coverage": "Six-page executive summary inspected. Industrial installations are not a direct forecast of general-purpose humanoid production.",
+      "input": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S15",
+      "title": "Electricity 2026: Grids",
+      "date": "2026",
+      "kind": "International Energy Agency / infrastructure report",
+      "url": "https://www.iea.org/reports/electricity-2026/grids",
+      "coverage": "Grid queues, lead times and options for faster capacity integration inspected.",
+      "input": "https://www.iea.org/reports/electricity-2026/grids",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S16",
+      "title": "When productivity booms, do interest rates rise?",
+      "date": "2026-11-20",
+      "kind": "Lepetit & Miller / Federal Reserve staff research",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
+      "coverage": "Historical VAR findings and qualifications inspected. Staff research, not a Board policy statement or an ASI experiment.",
+      "input": "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S17",
+      "title": "We Must Pace the Frontier",
+      "date": "2026-09",
+      "kind": "Dario Amodei / policy advocacy",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+      "coverage": "Policy proposal inspected. Evidence of intent and concern; not evidence of enacted limits or their eventual effect.",
+      "input": "https://darioamodei.com/post/we-must-pace-the-frontier",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S18",
+      "title": "The Productivity J-Curve",
+      "date": "2018; revised 2020",
+      "kind": "Brynjolfsson, Rock & Syverson / economic research",
+      "url": "https://www.nber.org/papers/w25148",
+      "coverage": "Abstract/search record inspected. Full paper could not be retrieved through the browsing tool; historical framework, not a 2026 deployment estimate.",
+      "input": "https://www.nber.org/papers/w25148",
+      "status": "partial",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S19",
+      "title": "Riemann Hypothesis proof announcement",
+      "date": "2026-11",
+      "kind": "Levent Alpöge / researcher announcement",
+      "url": "https://alpo.ge/remark.pdf",
+      "coverage": "Four-page announcement inspected. The complete Lean proof was not independently executed or verified in this assessment.",
+      "input": "https://alpo.ge/remark.pdf",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S20",
+      "title": "On the Navier–Stokes Millennium Prize Problem",
+      "date": "2026-09-08",
+      "kind": "OpenAI / company research announcement",
+      "url": "https://openai.com/index/navier-stokes-solution/",
+      "coverage": "Public result and workflow description inspected. The underlying proof was not independently checked in this assessment.",
+      "input": "https://openai.com/index/navier-stokes-solution/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S21",
+      "title": "The Millennium Prize Problems",
+      "date": "Accessed 2026-12-03",
+      "kind": "Clay Mathematics Institute / prize authority",
+      "url": "https://www.claymath.org/millennium-problems/",
+      "coverage": "Institute status page inspected. Riemann and Navier–Stokes were in the active category, separately from solved problems.",
+      "input": "https://www.claymath.org/millennium-problems/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S22",
+      "title": "Open models lag state-of-the-art closed models by four months",
+      "date": "2026-05-29",
+      "kind": "Epoch AI / external measurement",
+      "url": "https://epoch.ai/data-insights/open-closed-eci-gap",
+      "coverage": "Dated historical estimate inspected. Not used as an exact December 2026 gap or a forecast of future convergence.",
+      "input": "https://epoch.ai/data-insights/open-closed-eci-gap",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    }
+  ],
+  "coverage": {
+    "identity": "Letter edition identified from its contents; issuer authenticity not independently authenticated",
+    "textual": "Full 167-page extraction read",
+    "visual": "Selected key charts inspected, not every figure independently audited",
+    "verification": "Selected material claims checked against public primary sources",
+    "temporal": "Public evidence reviewed through December 3, 2026",
+    "citation": "PDF-page-addressable claims and linked public sources"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "situation-awareness-letter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent critical assessment of Situational Awareness LP Letter 5, with interactive educational scenarios",
+  "scripts": {
+    "build": "node src/export_specs.cjs && python src/build_report.py",
+    "test": "node src/test_models.cjs && python src/privacy_audit.py",
+    "test:browser": "python src/verify_report.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,1158 @@
+{
+  "title": "The intelligence loop. The investment gap.",
+  "subtitle": "A critical reading of Situational Awareness LP, Letter 5",
+  "as_of": "December 3, 2026",
+  "verdict": "The letter is strongest as a map of shifting AI bottlenecks. It is less established as a calibrated superintelligence timetable, and less established still as proof of extraordinary security returns.",
+  "method": "Independent commentary corroborates selected inputs, not every conclusion. Company disclosures remain self-reports. The issuer provenance, private models and reported fund performance have not been independently authenticated or audited.",
+  "summary": [
+    [
+      "Research feedback",
+      "pp. 10–31",
+      "The letter estimates overall AI progress is already 1.5–2× its old pace. Its model projects about three historical years of progress in 2027, with chart scenarios near 1.8–6.2 years. It expects superhuman automated AI researchers by late 2027 and superintelligence in 2028. These are forecasts, not observations."
+    ],
+    [
+      "Persistent agents",
+      "pp. 32–39",
+      "The next product transition is from a virtual intern to a virtual department: coordinated agents, manager agents, persistent memory and days or weeks of work. The letter treats internal lab adoption as an advance view of broader enterprise workflows."
+    ],
+    [
+      "Revenue intensification",
+      "pp. 40–53",
+      "Combined OpenAI and Anthropic revenue is forecast to exceed a $1T annualized run rate at the end of 2027. Routes include broader white-collar adoption and a small group of very intensive users. An exit run rate is not the revenue earned during the full calendar year."
+    ],
+    [
+      "Policy and market expectations",
+      "pp. 54–68",
+      "The author sees pacing as an expected response to rapid capabilities, and a severe shutdown as a tail risk. He interprets low prices and modest revenue estimates as markets effectively expecting AI stagnation. That interpretation requires strong auxiliary assumptions."
+    ],
+    [
+      "A sequence of bottlenecks",
+      "pp. 69–109; 149–156",
+      "The preferred expressions shift from chips to power, memory, frontier labs, spot compute and robotics. The approach seeks the scarce complement to each new phase of the technology rather than a permanent basket of AI winners."
+    ],
+    [
+      "Obsolescence and cash",
+      "pp. 110–121",
+      "Superintelligence may undermine the human expertise and intellectual property supporting many corporate valuations, including AI companies. The author favors collecting cash before replacement and extends this concern to other assets. The scale and timing of that extension are speculative."
+    ],
+    [
+      "Portfolio survival",
+      "pp. 123–146",
+      "The fund reports a 67% net July loss amid falling longs, adverse short moves and liquidity pressure. It subsequently adopted fully paid positions and options and began strengthening independent risk governance. The reported fund results have not been independently audited here."
+    ]
+  ],
+  "rubric": [
+    {
+      "id": "A",
+      "name": "Technical feedback",
+      "question": "Does better AI make the next research cycle sufficiently more productive?",
+      "measure": "Useful, verified algorithmic improvement per total research dollar and calendar month; repeated successor-to-successor gains at matched resources.",
+      "boundary": "Production of capabilities, including research judgment, experimental compute, evaluation quality and loop strength.",
+      "assessment": "Evidence supports substantial acceleration in some workflows. Self-sustaining acceleration on the proposed schedule remains unestablished.",
+      "score": "2 for observed acceleration; 1 for self-sustaining RSI"
+    },
+    {
+      "id": "B",
+      "name": "Realization and timing",
+      "question": "How quickly do capabilities become reliable, usable systems?",
+      "measure": "End-to-end success, human intervention, verification delay, commercial integration, physical delivery and policy restrictions.",
+      "boundary": "Translation from a technical capability into deployed activity. A new capability and a scaled economic deployment need not arrive together.",
+      "assessment": "The exact 2027–28 sequence is more fragile than the directional claim that AI will become much more useful.",
+      "score": "1 for the specific schedule"
+    },
+    {
+      "id": "C",
+      "name": "Economic capture",
+      "question": "Who retains the surplus after costs and competition?",
+      "measure": "External willingness to pay, retention, full margins, substitution, bargaining power, supply response and durability of advantages.",
+      "boundary": "Allocation of economic value among users, labs, infrastructure, workers and other owners. Total value created is not provider profit.",
+      "assessment": "Scarcity rents are credible. The revenue mapping and permanent-monopoly extrapolations need substantially more evidence.",
+      "score": "2 for near-term scarcity; 1 for durable capture"
+    },
+    {
+      "id": "D",
+      "name": "Security payoff",
+      "question": "What does the investor earn at the price and financing terms actually paid?",
+      "measure": "Diluted cash-flow valuation, replacement investment, contractual rights, residual value, liquidity and adverse-path survival.",
+      "boundary": "Conversion of a business outcome into the payoff to a specific security and portfolio. Financing can fail even if a terminal thesis is right.",
+      "assessment": "Short payback and financing resilience are useful principles. Exceptional upside targets have not been independently underwritten.",
+      "score": "1 for targets; 2 for improved financing discipline"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "title": "The historical scaling loop supplies a stable baseline",
+      "axis": "A",
+      "status": "Qualified",
+      "score": 2,
+      "pages": "10–15",
+      "statement": "Physical compute and algorithmic efficiency each improved about 3× annually, together yielding roughly 10× more effective compute.",
+      "assessment": "Useful rough accounting, not a universal constant. Benchmark changes, workload mix, inference budgets and algorithmic gains need separate treatment.",
+      "assumptions": "The same effective-compute concept and outcome measure remain meaningful over time.",
+      "test": "Estimate comparable quality at fixed resources across dated model cohorts.",
+      "sources": [
+        "S00",
+        "S08"
+      ]
+    },
+    {
+      "id": "C02",
+      "title": "AI is substantially accelerating AI R&D",
+      "axis": "A",
+      "status": "Supported in scope",
+      "score": 2,
+      "pages": "16–26",
+      "statement": "Internal model use is materially increasing the rate of useful AI research.",
+      "assessment": "Corroborated in important settings. METR supports faster progress at Anthropic, while causal attribution and generalization retain material uncertainty.",
+      "assumptions": "Reported capability gains reflect useful progress rather than only a favorable task mix.",
+      "test": "Repeat the external assessment across labs and compare gains at matched resources.",
+      "sources": [
+        "S01",
+        "S03"
+      ]
+    },
+    {
+      "id": "C03",
+      "title": "More code demonstrates more useful research",
+      "axis": "A",
+      "status": "Qualified",
+      "score": 1,
+      "pages": "18–24",
+      "statement": "Large increases in code shipped are evidence of rapidly rising research capacity.",
+      "assessment": "Code is an intermediate output. More experiments and code can still produce low-value work or impose review costs. The letter itself acknowledges this distinction.",
+      "assumptions": "Code volume tracks valuable experiments and verified improvements.",
+      "test": "Track verified algorithmic gains per total research cost, not lines changed.",
+      "sources": [
+        "S00",
+        "S03"
+      ]
+    },
+    {
+      "id": "C04",
+      "title": "Internal lab spending predicts general enterprise spending",
+      "axis": "C",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "18–20; 45–50",
+      "statement": "Lab employees’ very intensive model use previews spending elsewhere in the economy.",
+      "assessment": "A useful leading indicator in some technical settings, but labs have exceptional tooling, staff and returns to better AI. List-price consumption is not an external purchase.",
+      "assumptions": "Enough outside users can obtain comparable incremental value and can pay for it.",
+      "test": "Measure paid customer cohorts, incremental output, retention and full cost.",
+      "sources": [
+        "S00",
+        "S09"
+      ]
+    },
+    {
+      "id": "C05",
+      "title": "Early acceleration establishes self-sustaining RSI",
+      "axis": "A",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "26–29",
+      "statement": "Growing AI assistance will feed back into successively faster research and capability gains.",
+      "assessment": "Assistance, acceleration, stronger feedback and self-sustaining acceleration are different propositions. Demonstrating an initial loop does not establish its future gain.",
+      "assumptions": "Research elasticities stay sufficiently high despite harder ideas, scarce experiments and verification costs.",
+      "test": "Demonstrate that improved successors produce further improvements more effectively under matched budgets.",
+      "sources": [
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "C06",
+      "title": "Research taste is no longer a serious barrier",
+      "axis": "A",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "23–28",
+      "statement": "Rapid progress on research-taste measurements suggests no fundamental barrier to frontier research judgment.",
+      "assessment": "Evidence of improvement is relevant; it is not proof of broad frontier judgment. The specific TasteVal numbers were not independently reproduced in this review.",
+      "assumptions": "Judgment on selected measurable tasks transfers to selecting valuable open-ended research agendas.",
+      "test": "Use novel end-to-end research tasks, hidden evaluation and expert assessment of generalization.",
+      "sources": [
+        "S00",
+        "S02",
+        "S07"
+      ]
+    },
+    {
+      "id": "C07",
+      "title": "2027 delivers about three historical years of progress",
+      "axis": "A",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "26–30",
+      "statement": "The central scenario is a roughly 3× progress year, with a wide sensitivity range.",
+      "assessment": "A coherent scenario. The public evidence does not establish the calibrated probability of this outcome. Model uncertainty extends beyond parameter sensitivity.",
+      "assumptions": "The capability metric, feedback trajectory and bottleneck treatment remain valid.",
+      "test": "Pre-register metrics and compare quarterly outcome changes with the forecast.",
+      "sources": [
+        "S00",
+        "S08"
+      ]
+    },
+    {
+      "id": "C08",
+      "title": "95% of AI R&D is fully automated by November 2027",
+      "axis": "B",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "17",
+      "statement": "Extrapolating automation regimes gives 50% fully automated by June and 95% by November 2027.",
+      "assessment": "The chart explicitly says the fully automated category is assumed: no task had been rated at that level. Its final regime transition is unobserved.",
+      "assumptions": "The last step has a similar lag to earlier steps and includes agenda-setting, evaluation and integration.",
+      "test": "Measure completed end-to-end research projects and residual human work, including failed runs.",
+      "sources": [
+        "S00",
+        "S04",
+        "S07"
+      ]
+    },
+    {
+      "id": "C09",
+      "title": "A high capability index implies nearly complete remote-work automation",
+      "axis": "B",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "38–39",
+      "statement": "A fitted relationship maps future ECI to near-saturation of the Remote Labor Index.",
+      "assessment": "A benchmark fit is not a direct estimate of economy-wide autonomous employment. The plotted unreleased model is placed on a curve, not measured there.",
+      "assumptions": "The task sample, reliability requirement and economic setting remain representative.",
+      "test": "Track paid, long-duration work completed reliably in real organizations.",
+      "sources": [
+        "S00",
+        "S08",
+        "S02"
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "Superintelligence arrives in 2028",
+      "axis": "B",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "29; 148",
+      "statement": "The transition from automated AI researchers to broad superintelligence occurs on a short schedule.",
+      "assessment": "Credible as a scenario deserving preparation. The public evidence does not justify a narrowly concentrated calendar forecast.",
+      "assumptions": "Strong feedback, limited serial delays, broad transfer and manageable policy constraints all align.",
+      "test": "Specify observable milestones and track their completion and lags.",
+      "sources": [
+        "S00",
+        "S05",
+        "S07"
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "The math breakthroughs are settled evidence of general research autonomy",
+      "axis": "A",
+      "status": "Qualified",
+      "score": 1,
+      "pages": "27–28; 34–37",
+      "statement": "Riemann and Navier–Stokes illustrate AI systems surpassing the best human researchers.",
+      "assessment": "The announcements exist. This assessment did not execute the proofs; Clay’s inspected page listed both as active. Even granting the results, broad research transfer is a separate claim.",
+      "assumptions": "Formal-math success transfers to domains with costly, noisy or delayed verification.",
+      "test": "Check independent proof verification and diverse research outcomes, not only selected successes.",
+      "sources": [
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Math leads code and broader work by stable lags",
+      "axis": "B",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "36–39",
+      "statement": "Math leads code by 6–9 months and code leads broader work by another 12–18 months.",
+      "assessment": "An informative narrative pattern, not an established invariant. Task verifiability and integration can change the lag across domains.",
+      "assumptions": "A small history of transitions identifies stable future timing relationships.",
+      "test": "Measure comparable task cohorts and report the distribution of lags.",
+      "sources": [
+        "S00",
+        "S02"
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Persistent swarms are the next broad product paradigm",
+      "axis": "B",
+      "status": "Qualified",
+      "score": 2,
+      "pages": "32–39",
+      "statement": "Manager agents coordinate large persistent teams and expand what users can delegate.",
+      "assessment": "The architecture is plausible. It needs end-to-end benefit relative to simpler systems at matched cost; task count is not a productivity measure.",
+      "assumptions": "Coordination and verification costs grow slowly enough to preserve net gains.",
+      "test": "Compare single-agent, best-of-k and swarm systems on the same budget and task.",
+      "sources": [
+        "S00",
+        "S02",
+        "S06"
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "Lab exit revenue exceeds $1T in 2027",
+      "axis": "C",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "40–53",
+      "statement": "Broader adoption and intensive use produce more than a trillion dollars of annualized revenue.",
+      "assessment": "The routes are economically conceivable, but require evidence on paid demand, supply, pricing and deployment. Exit run rate must not be confused with annual earned revenue.",
+      "assumptions": "Capability gains generate sufficient external usage at viable realized prices.",
+      "test": "Track realized revenue, customer retention, pricing and capacity rather than internal list-price usage.",
+      "sources": [
+        "S00",
+        "S09"
+      ]
+    },
+    {
+      "id": "C15",
+      "title": "50,000 intense users establish a trillion-dollar market",
+      "axis": "C",
+      "status": "Qualified",
+      "score": 1,
+      "pages": "45–48",
+      "statement": "50,000 users spending $20M per year generate $1T.",
+      "assessment": "The multiplication is valid. It is a demand hypothesis, not evidence that those users exist at that spending level.",
+      "assumptions": "Users can produce and retain enough incremental value to fund the expenditure.",
+      "test": "Observe outside customers sustaining that spending with demonstrated returns.",
+      "sources": [
+        "S00"
+      ]
+    },
+    {
+      "id": "C16",
+      "title": "Modest revenue forecasts imply only 0.3–0.6× technical progress",
+      "axis": "C",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "41–43; 63–68",
+      "statement": "Market revenue forecasts can be inverted into a very bearish capability forecast.",
+      "assessment": "The inversion is not unique. Adoption, prices, competition, capacity and value capture can change independently of technical progress.",
+      "assumptions": "A stable historical capability–revenue mapping survives the regime change.",
+      "test": "Compare alternative models with price and adoption variables and genuine out-of-sample tests.",
+      "sources": [
+        "S00",
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "id": "C17",
+      "title": "Anthropic is highly profitable",
+      "axis": "C",
+      "status": "Qualified",
+      "score": 2,
+      "pages": "75–78",
+      "statement": "High inference margins and revenue per GW demonstrate an excellent business.",
+      "assessment": "Economic traction is real, but compute margin, operating income, cash flow and shareholder earnings are distinct. The filing reports a Q3 operating loss.",
+      "assumptions": "The full ongoing cost of frontier research, staffing, equity compensation and infrastructure is covered.",
+      "test": "Reconcile operating results, cash flow, dilution and recurring investment.",
+      "sources": [
+        "S00",
+        "S10"
+      ]
+    },
+    {
+      "id": "C18",
+      "title": "The leading lab’s research advantage becomes a durable monopoly",
+      "axis": "C",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "78–82",
+      "statement": "Better AI compounds into better research, greater capability separation and pricing power.",
+      "assessment": "A credible force toward concentration. Faster imitation, efficient entrants, distillation and customer switching can push in the other direction.",
+      "assumptions": "The lead increases faster than research knowledge diffuses and entry costs fall.",
+      "test": "Track capability gaps, costs, switching and competitive margins over time.",
+      "sources": [
+        "S00",
+        "S22",
+        "S05"
+      ]
+    },
+    {
+      "id": "C19",
+      "title": "Large compute commitments are manageable",
+      "axis": "D",
+      "status": "Qualified",
+      "score": 1,
+      "pages": "82–84",
+      "statement": "Cash, scheduled obligations and spot purchases make the commitment burden less threatening than headline totals suggest.",
+      "assessment": "Timing matters, and flexible marginal capacity can help. A downside case must still include revenue delays, fixed payments, new financing and obsolescence.",
+      "assumptions": "Cash receipts arrive before obligations and the stated flexibility works under stress.",
+      "test": "Build a monthly cash waterfall for demand, pricing and funding shocks.",
+      "sources": [
+        "S00",
+        "S10"
+      ]
+    },
+    {
+      "id": "C20",
+      "title": "Inference is bound by memory rather than compute",
+      "axis": "A",
+      "status": "Qualified",
+      "score": 2,
+      "pages": "88–89",
+      "statement": "The shift toward inference and RL increases the importance of memory bandwidth and capacity.",
+      "assessment": "Sound for important workloads, particularly decode. Prefill and other workloads can be compute-heavy; the mix and architecture matter.",
+      "assumptions": "The relevant workload mix remains memory-intensive after optimization.",
+      "test": "Measure bottlenecks, batch sizes, latency constraints and memory intensity by workload.",
+      "sources": [
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "id": "C21",
+      "title": "Memory suppliers can earn exceptional near-term rents",
+      "axis": "C",
+      "status": "Supported in scope",
+      "score": 2,
+      "pages": "86–97",
+      "statement": "Fast AI demand and slow capacity growth create strong pricing and earnings.",
+      "assessment": "There is direct support for substantial current scarcity rents. Their duration remains conditional on capacity, contracts, efficiency and demand.",
+      "assumptions": "Demand growth outruns quality-adjusted supply and substitution long enough.",
+      "test": "Track realized pricing, capacity, cash returns and customer inventory.",
+      "sources": [
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "id": "C22",
+      "title": "A 1× forward earnings multiple makes downside limited",
+      "axis": "D",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "65; 94–96",
+      "statement": "Very low multiples on projected earnings make the investments highly asymmetric.",
+      "assessment": "A low multiple is only as reliable as the denominator. Peak margins, capex, cash allocation, governance and cycle reversal can change equity value.",
+      "assumptions": "Forecast profit becomes distributable cash and survives the period needed for payback.",
+      "test": "Underwrite low, mid-cycle and severe-downside cash flows per diluted share.",
+      "sources": [
+        "S00",
+        "S11"
+      ]
+    },
+    {
+      "id": "C23",
+      "title": "DRAM scarcity pulls up NAND value",
+      "axis": "C",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "94–96",
+      "statement": "Offloading context and new flash products allow NAND to substitute for more expensive memory.",
+      "assessment": "An economically coherent substitution mechanism. The extent depends on bandwidth, endurance, access patterns and software choices; DRAM and NAND are not interchangeable.",
+      "assumptions": "The savings exceed integration and performance costs across enough workloads.",
+      "test": "Observe production deployments, purchase volumes and unit economics.",
+      "sources": [
+        "S00",
+        "S13"
+      ]
+    },
+    {
+      "id": "C24",
+      "title": "RSI implies steadily rising spot-compute prices",
+      "axis": "C",
+      "status": "Qualified",
+      "score": 1,
+      "pages": "98–105",
+      "statement": "Useful intelligence per compute unit grows faster than capacity, raising short-term rental prices.",
+      "assessment": "A credible scarcity scenario, not a necessary consequence of capability gains. Efficiency, new supply, competition and hardware mix can reduce rents.",
+      "assumptions": "Demand for useful computation outruns quality-adjusted supply.",
+      "test": "Track comparable hardware cohorts, utilization, realized rental rates and costs.",
+      "sources": [
+        "S00",
+        "S03",
+        "S13"
+      ]
+    },
+    {
+      "id": "C25",
+      "title": "Installed compute hedges supply-chain disruption",
+      "axis": "D",
+      "status": "Qualified",
+      "score": 1,
+      "pages": "105",
+      "statement": "Existing capacity becomes more valuable if new chip supply or construction is constrained.",
+      "assessment": "Conditional protection. Customer failure, power interruptions, regulation of use and correlated funding stress can offset the scarcity benefit.",
+      "assumptions": "Demand and legal operation remain intact during the supply shock.",
+      "test": "Stress customer, power, financing and utilization together with the supply shock.",
+      "sources": [
+        "S00",
+        "S15"
+      ]
+    },
+    {
+      "id": "C26",
+      "title": "Robotics is a software problem",
+      "axis": "B",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "106–109",
+      "statement": "More capable general models can unlock hardware already available.",
+      "assessment": "An important opportunity, but scaled deployment still depends on safety, maintenance, reliability, integration, throughput and manufacturing.",
+      "assumptions": "Software progress dominates all remaining costs and physical constraints on the relevant schedule.",
+      "test": "Compare installed lifetime cost per reliable human-equivalent work hour.",
+      "sources": [
+        "S00",
+        "S14"
+      ]
+    },
+    {
+      "id": "C27",
+      "title": "Robots and physical RSI quickly remove compute-supply limits",
+      "axis": "B",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "30–31; 108–109",
+      "statement": "Better AI designs chips and robots build factories, accelerating the physical supply loop.",
+      "assessment": "A credible longer-run mechanism with several additional clocks. Design, qualification, equipment, permits and production cannot be inferred from software speed alone.",
+      "assumptions": "Physical processes become automatable and expandable quickly enough.",
+      "test": "Track qualified production output and delivery, rather than design milestones alone.",
+      "sources": [
+        "S00",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "id": "C28",
+      "title": "Most equities lose most of their value under ASI",
+      "axis": "C",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "110–118",
+      "statement": "Cheap replication undermines human capital, IP, management and eventually hard assets.",
+      "assessment": "The direction is important for some moats. Ownership, legal rights, trusted distribution and scarce complements require additional analysis. Relative wealth share and real purchasing power are different outcomes.",
+      "assumptions": "Replacement destroys economic rights and rents faster than firms can adapt or distribute cash.",
+      "test": "Model each source of rents and its legal, physical and economic replacement mechanism.",
+      "sources": [
+        "S00"
+      ]
+    },
+    {
+      "id": "C29",
+      "title": "AI-driven productivity makes long bonds crater",
+      "axis": "C",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "118–119",
+      "statement": "High real investment returns push up real yields, reducing bond values.",
+      "assessment": "One theoretical channel. November Federal Reserve staff research finds anticipated productivity gains can lower long yields and an estimate of r*. Neither result is an ASI experiment.",
+      "assumptions": "Investment demand dominates saving, risk and term-premium effects.",
+      "test": "Compare competing macro channels and distinguish nominal yields, real yields and term premia.",
+      "sources": [
+        "S00",
+        "S16"
+      ]
+    },
+    {
+      "id": "C30",
+      "title": "Gold and real estate fail while historical artifacts retain value",
+      "axis": "C",
+      "status": "Plausible, unproven",
+      "score": 1,
+      "pages": "119–120",
+      "statement": "Asteroid mining and robotic construction undermine conventional safe assets; unique cultural artifacts resist replication.",
+      "assessment": "Highly speculative in timing and magnitude. Scarce land, legal restrictions, extraction economics, preferences and liquidity all matter. A smaller share of world wealth can coexist with higher purchasing power.",
+      "assumptions": "New supply is economic and scalable; artifact demand and ownership remain durable.",
+      "test": "Specify costs, delivery dates, property rights and the numeraire of the claimed loss.",
+      "sources": [
+        "S00"
+      ]
+    },
+    {
+      "id": "C31",
+      "title": "Pacing trims the right tail without creating material investment downside",
+      "axis": "D",
+      "status": "Overextended",
+      "score": 1,
+      "pages": "56–62",
+      "statement": "Moderate restrictions slow an exceptionally fast trajectory but leave ample upside.",
+      "assessment": "A delay can hurt valuation through later cash flows, funding needs, dilution and competition even if eventual progress remains strong.",
+      "assumptions": "Prices already discount the entire cost of delay and new obligations are manageable.",
+      "test": "Run delayed cash-flow and higher-financing-cost scenarios at the entry price.",
+      "sources": [
+        "S00",
+        "S17"
+      ]
+    },
+    {
+      "id": "C32",
+      "title": "The July postmortem explains an independently verified fund loss",
+      "axis": "D",
+      "status": "Not independently verified",
+      "score": 1,
+      "pages": "3; 123–129",
+      "statement": "The fund reports a 67% net July loss and describes long/short and liquidity failures.",
+      "assessment": "The report supplies a plausible account of basis and financing risk. The investor letter and its performance table were not independently audited in this assessment.",
+      "assumptions": "Reported valuations, net returns and descriptions reflect the full economic position.",
+      "test": "Obtain administrator/auditor records and position-level attribution.",
+      "sources": [
+        "S00"
+      ]
+    },
+    {
+      "id": "C33",
+      "title": "Fully paid positions remove the previous financing failure mode",
+      "axis": "D",
+      "status": "Supported in scope",
+      "score": 2,
+      "pages": "130–135",
+      "statement": "Fully paid stock and bounded-loss options reduce forced liquidation risk.",
+      "assessment": "Sound principle when contracts actually bound all obligations. Permanent loss, liquidity, counterparty and operational risks remain. No portfolio structure guarantees all forms of survival.",
+      "assumptions": "Collateral, recourse and derivatives are consistent with the stated maximum loss.",
+      "test": "Inspect legal terms, stress liquidity and identify remaining contingent obligations.",
+      "sources": [
+        "S00"
+      ]
+    },
+    {
+      "id": "C34",
+      "title": "A sequence of bets proves a repeatable rotation advantage",
+      "axis": "D",
+      "status": "Qualified",
+      "score": 1,
+      "pages": "69–70; 120–121",
+      "statement": "Rotating among successive AI winners can outperform holding a single asset.",
+      "assessment": "Possible, but the illustrative chart selects annual leaders with hindsight. It is explicitly not the fund’s return and does not establish achievable future rotation skill.",
+      "assumptions": "The next winners can be identified and traded before prices adjust, after costs and taxes.",
+      "test": "Evaluate pre-registered recommendations, turnover, execution and the full distribution of misses.",
+      "sources": [
+        "S00"
+      ]
+    }
+  ],
+  "analyses": [
+    {
+      "id": "feedback-analysis",
+      "title": "A stronger loop is not yet a closed-loop proof",
+      "axis": "A",
+      "lede": "The strongest conclusion is that AI materially accelerates some research. The decisive unresolved question is how much of that improvement survives the next bottleneck.",
+      "blocks": [
+        [
+          "What is corroborated",
+          "METR’s main specification estimates Anthropic capability progress on well-specified tasks at 1.9× its earlier rate, with a 95% interval of 1.5–2.8×. It judges much of the current acceleration attributable to AI. The public report also describes redacted evidence, uncertainty and sensitivity to modeling choices. This is substantive evidence, not a proof of a future trajectory.",
+          [
+            "S01"
+          ]
+        ],
+        [
+          "Four different claims",
+          "AI helping researchers; AI accelerating useful research; improved AI strengthening that acceleration; and self-sustaining acceleration are four distinct propositions. A positive relationship at one point in time does not identify the feedback gain, its future elasticity or its latency.",
+          []
+        ],
+        [
+          "Improving the improver",
+          "AIDE² found successive agent-harness improvements with held-out transfer. Its test of whether the discovered agent was better at driving further self-improvement was inconclusive. Useful self-improvement can therefore be observed without demonstrating an accelerating chain of self-improvers.",
+          [
+            "S06"
+          ]
+        ],
+        [
+          "The economic condition",
+          "Cunningham and colleagues model the elasticities connecting research productivity, algorithms and capabilities. Their tentative September calibration did not establish self-sustaining acceleration, but emphasized strengthening feedback and uncertainty. That earlier estimate does not override later evidence; the distinction between feedback and sufficient feedback remains useful.",
+          [
+            "S05"
+          ]
+        ],
+        [
+          "Inputs are not outcomes",
+          "Token spending, code volume and agent runtime are input or intermediate measures. OpenAI reports 1.68× as many logged experiments per active experimenter as its 2025 baseline, while cautioning that activity is not necessarily progress. The target measure is verified quality or efficiency gain per total dollar and month.",
+          [
+            "S03"
+          ]
+        ],
+        [
+          "A useful bottleneck calculation",
+          "If 80% of a workflow becomes 20× faster, Amdahl’s law gives an overall speedup of 1 / (0.20 + 0.80 / 20) = 4.17×. This is an illustrative calculation, not a measurement of a lab. The remaining tasks can later improve, but a new bottleneck can also emerge.",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "timing-analysis",
+      "title": "The calendar contains more assumptions than the headline",
+      "axis": "B",
+      "lede": "A rapid transition is a serious scenario. The exact dates demand stronger evidence than the observation that AI is becoming dramatically more useful.",
+      "blocks": [
+        [
+          "An unobserved final regime",
+          "The letter’s page 17 chart labels full automation as an assumption: no task had been rated at that level. Extending earlier automation regimes into 50% or 95% full automation is therefore an extrapolation across an unobserved boundary, even though the caption discloses this clearly.",
+          []
+        ],
+        [
+          "The measuring instrument",
+          "ECI aggregates benchmark performance using item-response theory and Bayesian modeling. An ECI-equivalent year is useful bookkeeping; it is not a physical unit of autonomous economic competence. Scenario percentiles within a model do not encompass every plausible model error.",
+          [
+            "S08"
+          ]
+        ],
+        [
+          "Public-model evidence adds caution",
+          "METR’s November study finds rapid progress but no strong acceleration or deceleration across the overall public frontier on its composite index. Judgment remains weaker without clear empirical feedback; swarms help mainly on verifiable tasks with fast feedback. Internal and public studies need not contradict each other because their models and measurements differ.",
+          [
+            "S02"
+          ]
+        ],
+        [
+          "Research execution and judgment differ",
+          "Anthropic distinguishes strong execution of specified work from remaining gaps in choosing goals. Epoch’s InnovationEval also finds difficulty with novel end-to-end algorithm research, though its task and sample are limited and newer models face contamination. Neither observation proves a permanent barrier.",
+          [
+            "S04",
+            "S07"
+          ]
+        ],
+        [
+          "Math is unusually verifiable",
+          "The cited Riemann and Navier–Stokes announcements exist. This review did not independently execute the proofs. Clay’s inspected page placed both under active problems, separately from solved problems; this status does not establish that the proposed proofs are wrong. Granting the breakthroughs still leaves transfer to empirical science and organizations unresolved.",
+          [
+            "S19",
+            "S20",
+            "S21"
+          ]
+        ],
+        [
+          "Software and physical time",
+          "IFR reports 603,307 industrial installations in 2025 and describes general-purpose physical AI and most humanoids as not yet industrial-grade. This is not a ceiling on future production. It shows why model competence and a reliable manufacturing-and-service system should be timed separately.",
+          [
+            "S14"
+          ]
+        ],
+        [
+          "Capital can help without deleting time",
+          "IEA describes 5–15 years for new grid infrastructure versus roughly 1–3 years for datacenters, and identifies faster integration options. Higher willingness to pay can accelerate some projects without guaranteeing that every physical dependency compresses to a software release cycle.",
+          [
+            "S15"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "capture-analysis",
+      "title": "Economic value and producer revenue can diverge",
+      "axis": "C",
+      "lede": "The letter’s largest inferential leap is the claim that modest revenue forecasts uniquely imply slow technical progress.",
+      "blocks": [
+        [
+          "The inverse is not identified",
+          "Revenue equals realized price times paid usage. Usage and price also depend on adoption, supply, integration, trust, competition and bargaining power. Fast technical progress can coexist with moderate lab revenue if users retain the surplus or competitors lower prices. A historical fit does not uniquely identify the market’s capability forecast.",
+          []
+        ],
+        [
+          "Intensification is real, but it is not a demand curve",
+          "OpenAI’s December study reports frontier-model requests per active business user rising 3.5× against 1.4× overall between April and November. Its department-level capability/usage correlation is moderate. The result supports increasing intensity without establishing a trillion-dollar revenue mapping.",
+          [
+            "S09"
+          ]
+        ],
+        [
+          "The 50,000-user calculation",
+          "50,000 people × $20M annually = $1T. This proves that universal adoption is unnecessary, not that those customers will exist at that spending level. Internal lab consumption at external list prices is not an external transaction. Outside users must generate, retain and pay for enough value.",
+          []
+        ],
+        [
+          "Complementary investment",
+          "The productivity J-curve framework emphasizes changes in organization, processes and skills alongside a general-purpose technology. Better models may reduce these costs, but eliminating them on a short schedule is another forecast. The full NBER paper was not retrieved in this review; the abstract supports this limited framework claim.",
+          [
+            "S18"
+          ]
+        ],
+        [
+          "A lead can compound or diffuse",
+          "Better models can improve a leader’s research. They can also help entrants imitate methods, optimize small models and make switching easier. Epoch’s May four-month open–closed estimate is a dated example of diffusion, not today’s exact gap and not proof that divergence cannot occur.",
+          [
+            "S22"
+          ]
+        ],
+        [
+          "The missing numeraire",
+          "Losing nominal wealth, losing real purchasing power and becoming a smaller share of a richer world are different outcomes. The letter sometimes moves rhetorically between them. An investor’s consumption goal can improve even when a portfolio’s share of global wealth falls.",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "investment-analysis",
+      "title": "The security must work even when the story is imperfect",
+      "axis": "D",
+      "lede": "A company can be technologically central and a poor investment. Cash timing, entry price, financing and the duration of rents determine the payoff.",
+      "blocks": [
+        [
+          "Reconcile the profitability terms",
+          "Anthropic’s Q3 filing reports $16.956B of revenue, $9.863B of compute/infrastructure expense and a $567M GAAP operating loss. Revenue remaining after compute is about 42%, not operating margin. Positive nine-month operating cash flow supports real traction, but is a different measure from durable shareholder earnings.",
+          [
+            "S10"
+          ]
+        ],
+        [
+          "Memory is a credible scarcity mechanism",
+          "SK hynix reports an 80% Q3 operating margin and LTAs covering over half of 2027–28 capacity, alongside expansion plans. Current scarcity is supported; shortage through 2030 is management’s forecast. The duration of rents requires a separate supply-and-demand analysis.",
+          [
+            "S11"
+          ]
+        ],
+        [
+          "Memory intensity is endogenous",
+          "NVIDIA distinguishes compute-heavy prefill from memory-heavy decode. DeepSeek-V2 reports a 93.3% KV-cache reduction versus DeepSeek 67B: a specific architectural comparison, not an aggregate demand prediction. Workload growth and declining bytes per workload can act in opposite directions.",
+          [
+            "S12",
+            "S13"
+          ]
+        ],
+        [
+          "What spot compute is really a bet on",
+          "Compute revenue per kWh is service revenue normalized by energy input, not the electricity commodity price. Existing fleets benefit if useful-computation demand outgrows quality-adjusted supply. Faster algorithms and more efficient hardware can improve AI while lowering an old fleet’s rent.",
+          []
+        ],
+        [
+          "Pacing can hurt before it stops anything",
+          "Later revenue can reduce valuation through financing, dilution, competition and discounting even if eventual capabilities are strong. Amodei’s pacing proposal establishes an industry policy intention; it does not identify the eventual rules or their financial effect.",
+          [
+            "S17"
+          ]
+        ],
+        [
+          "Bonds do not have a single AI channel",
+          "Higher investment demand can raise real rates, but term premia, saving and risk matter too. A November Federal Reserve staff VAR study finds anticipated productivity improvements can lower long yields and an estimate of r*. It is historical, model-dependent research, not a prediction of ASI.",
+          [
+            "S16"
+          ]
+        ],
+        [
+          "Fully paid is a financing discipline",
+          "The letter reports a 67% net July loss and describes adverse long/short moves and liquidity pressure. A 67% loss requires about 203% growth to recover. Fully paid positions reduce margin-driven liquidation; they do not eliminate permanent loss, contract, counterparty or operational risk. The fund results remain unaudited in this review.",
+          []
+        ],
+        [
+          "A more robust underwriting question",
+          "How much cash can this particular security return before substitution, after replacement investment and dilution, under a delayed realization scenario? This is more useful than asking whether a company is an AI winner. Low multiples on peak projected earnings are not a substitute for that calculation.",
+          []
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S00",
+      "title": "Situational Awareness LP — Letter 5",
+      "date": "2026-11-24",
+      "kind": "Investor letter under review",
+      "url": "",
+      "coverage": "167-page investor letter dated November 24, 2026; full text read and selected key charts inspected. The source PDF is not redistributed. Issuer authenticity and reported fund performance have not been independently audited.",
+      "input": "Situational Awareness LP, Letter 5 (Q3 2026), November 24, 2026",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S01",
+      "title": "Independent assessment of AI R&D acceleration at Anthropic",
+      "date": "2026-11-05",
+      "kind": "METR / external assessment",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "coverage": "Public report inspected, including executive conclusions, methods, redactions and limitations. Private underlying evidence is not publicly reproducible.",
+      "input": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S02",
+      "title": "AI R&D-relevant capabilities are improving rapidly and getting harder to measure",
+      "date": "2026-11-20",
+      "kind": "METR / external evaluation",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "coverage": "Public results and methodological discussion inspected. Public models and task suites; not the complete internal lab frontier.",
+      "input": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S03",
+      "title": "Research acceleration: The jagged frontier",
+      "date": "2026-11-18",
+      "kind": "OpenAI / company research",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "coverage": "Company measurements inspected. Useful primary disclosure, not an independent causal experiment.",
+      "input": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S04",
+      "title": "When AI builds itself",
+      "date": "2026-06; accessed 2026-12-03",
+      "kind": "Anthropic / company research",
+      "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+      "coverage": "Public discussion of execution, research judgment and internal engineering metrics inspected.",
+      "input": "https://www.anthropic.com/institute/recursive-self-improvement",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S05",
+      "title": "The Economics of Recursive Self-Improvement",
+      "date": "2026-09-14",
+      "kind": "Cunningham et al. / research preprint",
+      "url": "https://arxiv.org/abs/2609.15802",
+      "coverage": "Abstract and available HTML introduction inspected. The tentative September calibration is not a current definitive estimate.",
+      "input": "https://arxiv.org/abs/2609.15802",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S06",
+      "title": "Recursive self-improvement of AI research agents",
+      "date": "2026-09-22",
+      "kind": "Srikanth et al., Weco AI / research preprint",
+      "url": "https://arxiv.org/html/2609.26457v1",
+      "coverage": "Methods and ignition-test discussion inspected. Harness improvement with fixed underlying models; limited seeds.",
+      "input": "https://arxiv.org/html/2609.26457v1",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S07",
+      "title": "Can AI automate AI R&D yet? Early evidence from InnovationEval",
+      "date": "2026-10-07",
+      "kind": "Epoch AI / external evaluation",
+      "url": "https://epoch.ai/publications/innovationeval",
+      "coverage": "Task design, results and limitations inspected. Small number of costly runs; newer models face memorization issues.",
+      "input": "https://epoch.ai/publications/innovationeval",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S08",
+      "title": "Epoch Capabilities Index: methodology",
+      "date": "Accessed 2026-12-03",
+      "kind": "Epoch AI / measurement documentation",
+      "url": "https://epoch.ai/data/eci-documentation/methodology",
+      "coverage": "IRT and Bayesian methodology inspected. Capability index is not a direct economic-output measure.",
+      "input": "https://epoch.ai/data/eci-documentation/methodology",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S09",
+      "title": "The demand for frontier intelligence",
+      "date": "2026-12-02",
+      "kind": "OpenAI Economic Research / company research",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "coverage": "Public business-usage analysis inspected. Requests and associations are not revenue or causal productivity estimates.",
+      "input": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S10",
+      "title": "Anthropic S-1/A, Amendment No. 2",
+      "date": "2026-11-10",
+      "kind": "SEC EDGAR / issuer filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "coverage": "Selected financial statements, quarterly tables, cash flow, commitments and governance disclosures inspected. Quarterly data are unaudited.",
+      "input": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S11",
+      "title": "SK hynix announces Q3 2026 financial results",
+      "date": "2026-10-28",
+      "kind": "SK hynix / issuer release",
+      "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "coverage": "Results and capacity commentary inspected. The shortage-through-2030 statement is management guidance.",
+      "input": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S12",
+      "title": "Co-designing AI model attention for fast, interactive long-context inference",
+      "date": "2026-07-31",
+      "kind": "NVIDIA / engineering publication",
+      "url": "https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference",
+      "coverage": "Primary engineering account inspected. Distinguishes compute-heavy prefill and memory-heavy decode.",
+      "input": "https://developer.nvidia.com/blog/co-designing-ai-model-attention-for-fast-interactive-long-context-inference",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S13",
+      "title": "DeepSeek-V2 technical report",
+      "date": "2024-06-19 revision",
+      "kind": "DeepSeek-AI / technical report",
+      "url": "https://arxiv.org/abs/2405.04434",
+      "coverage": "Abstract inspected. Reported KV-cache reduction is relative to DeepSeek 67B, not an industry demand forecast.",
+      "input": "https://arxiv.org/abs/2405.04434",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S14",
+      "title": "World Robotics 2026 — Industrial Robots, executive summary",
+      "date": "2026-09",
+      "kind": "International Federation of Robotics / industry statistics",
+      "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+      "coverage": "Six-page executive summary inspected. Industrial installations are not a direct forecast of general-purpose humanoid production.",
+      "input": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S15",
+      "title": "Electricity 2026: Grids",
+      "date": "2026",
+      "kind": "International Energy Agency / infrastructure report",
+      "url": "https://www.iea.org/reports/electricity-2026/grids",
+      "coverage": "Grid queues, lead times and options for faster capacity integration inspected.",
+      "input": "https://www.iea.org/reports/electricity-2026/grids",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S16",
+      "title": "When productivity booms, do interest rates rise?",
+      "date": "2026-11-20",
+      "kind": "Lepetit & Miller / Federal Reserve staff research",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
+      "coverage": "Historical VAR findings and qualifications inspected. Staff research, not a Board policy statement or an ASI experiment.",
+      "input": "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S17",
+      "title": "We Must Pace the Frontier",
+      "date": "2026-09",
+      "kind": "Dario Amodei / policy advocacy",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+      "coverage": "Policy proposal inspected. Evidence of intent and concern; not evidence of enacted limits or their eventual effect.",
+      "input": "https://darioamodei.com/post/we-must-pace-the-frontier",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S18",
+      "title": "The Productivity J-Curve",
+      "date": "2018; revised 2020",
+      "kind": "Brynjolfsson, Rock & Syverson / economic research",
+      "url": "https://www.nber.org/papers/w25148",
+      "coverage": "Abstract/search record inspected. Full paper could not be retrieved through the browsing tool; historical framework, not a 2026 deployment estimate.",
+      "input": "https://www.nber.org/papers/w25148",
+      "status": "partial",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S19",
+      "title": "Riemann Hypothesis proof announcement",
+      "date": "2026-11",
+      "kind": "Levent Alpöge / researcher announcement",
+      "url": "https://alpo.ge/remark.pdf",
+      "coverage": "Four-page announcement inspected. The complete Lean proof was not independently executed or verified in this assessment.",
+      "input": "https://alpo.ge/remark.pdf",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S20",
+      "title": "On the Navier–Stokes Millennium Prize Problem",
+      "date": "2026-09-08",
+      "kind": "OpenAI / company research announcement",
+      "url": "https://openai.com/index/navier-stokes-solution/",
+      "coverage": "Public result and workflow description inspected. The underlying proof was not independently checked in this assessment.",
+      "input": "https://openai.com/index/navier-stokes-solution/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S21",
+      "title": "The Millennium Prize Problems",
+      "date": "Accessed 2026-12-03",
+      "kind": "Clay Mathematics Institute / prize authority",
+      "url": "https://www.claymath.org/millennium-problems/",
+      "coverage": "Institute status page inspected. Riemann and Navier–Stokes were in the active category, separately from solved problems.",
+      "input": "https://www.claymath.org/millennium-problems/",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "id": "S22",
+      "title": "Open models lag state-of-the-art closed models by four months",
+      "date": "2026-05-29",
+      "kind": "Epoch AI / external measurement",
+      "url": "https://epoch.ai/data-insights/open-closed-eci-gap",
+      "coverage": "Dated historical estimate inspected. Not used as an exact December 2026 gap or a forecast of future convergence.",
+      "input": "https://epoch.ai/data-insights/open-closed-eci-gap",
+      "status": "acquired",
+      "reviewed_on": "2026-12-03"
+    }
+  ],
+  "monitor": [
+    [
+      "A",
+      "Verified research efficiency",
+      "Quality or efficiency gains at fixed total compute and cost; repeated better-successor research.",
+      "Rising output per matched resource across fresh tasks.",
+      "More code and tokens without improved verified outcomes."
+    ],
+    [
+      "B",
+      "Reliable autonomy",
+      "Completed long projects; intervention and verification time; delayed or failed runs.",
+      "Less human effort per valuable completed project at high reliability.",
+      "Long sessions that still need extensive rescue or ambiguous scoring."
+    ],
+    [
+      "B",
+      "Physical realization",
+      "Qualified equipment, delivered power, installed capacity and useful robot work hours.",
+      "Commercial delivery catches up with technical milestones.",
+      "Design announcements outrun qualification, permits or operating reliability."
+    ],
+    [
+      "C",
+      "Paid demand and capture",
+      "External cohort spending, retention, realized pricing and full margins.",
+      "Sustained customer ROI and cash generation after all recurring costs.",
+      "Internal list-price use grows while external paid economics weaken."
+    ],
+    [
+      "C",
+      "Scarcity duration",
+      "Memory intensity, capacity additions, comparable compute rents and utilization.",
+      "Demand outpaces quality-adjusted supply despite efficiency improvements.",
+      "Supply or substitution erodes pricing faster than the thesis assumes."
+    ],
+    [
+      "D",
+      "Cash and survival",
+      "Cash per diluted share, funding gaps, contractual obligations and liquidity stress.",
+      "The investment pays back without requiring the strongest timeline.",
+      "Upside needs repeated financing or an uninterrupted favorable market path."
+    ]
+  ],
+  "coverage": {
+    "identity": "Letter edition identified from its contents; issuer authenticity not independently authenticated",
+    "textual": "Full 167-page extraction read",
+    "visual": "Selected key charts inspected, not every figure independently audited",
+    "verification": "Selected material claims checked against public primary sources",
+    "temporal": "Public evidence reviewed through December 3, 2026",
+    "citation": "PDF-page-addressable claims and linked public sources"
+  },
+  "scoring": {
+    "scale": [
+      "0: contradicted, undefined or untestable",
+      "1: plausible mechanism; decisive evidence missing",
+      "2: relevant direct evidence with material gaps",
+      "3: repeated robust end-to-end corroboration"
+    ],
+    "note": "Ordinal evidence-strength judgments, not probabilities. Do not average the axes."
+  },
+  "scenario_scope": "Analyst-designed educational models. Not the SALP model, not fitted to private data, not probabilities, not company forecasts or trading recommendations."
+}

@@ -1,0 +1,10 @@
+qa-*.png
+qa-results.json
+qa-exported-scenario.json
+qa-live-*.json
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+.DS_Store
+Thumbs.db

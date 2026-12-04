@@ -1,0 +1,116 @@
+{
+  "primary": "index.html",
+  "research_as_of": "December 3, 2026",
+  "artifacts": [
+    {
+      "path": "index.html",
+      "primary": true,
+      "purpose": "Offline detailed report, claim ledger, source library and interactive scenarios",
+      "dependencies": [
+        "analysis-ir.json",
+        "src/template.html.in",
+        "src/report.css",
+        "src/scenarios.js",
+        "src/report.js"
+      ],
+      "source_dependencies": [
+        "S00",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "path": "analysis-ir.json",
+      "primary": false,
+      "purpose": "Canonical attributed claims and analysis",
+      "dependencies": [
+        "source-manifest.json"
+      ],
+      "source_dependencies": [
+        "S00",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "path": "source-manifest.json",
+      "primary": false,
+      "purpose": "Source locations, coverage, primary PDF hash and research cutoff",
+      "dependencies": [],
+      "source_dependencies": [
+        "S00",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "path": "src/scenarios.js",
+      "primary": false,
+      "purpose": "Inspectable reusable sensitivity-model equations",
+      "dependencies": [],
+      "source_dependencies": []
+    }
+  ],
+  "standalone_html_sha256": "8b66be7ee73fe38ca8b573f9c9f23ca22dc4d24226021a5c26df14667a721d17",
+  "validation": "See qa-results.json after verification."
+}
